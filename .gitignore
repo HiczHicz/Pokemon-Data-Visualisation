@@ -1,6 +1,24 @@
-.ipynb_checkpoints/
-.DS_Store
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Środowiska wirtualne
 .venv/
 venv/
+env/
+
+# macOS
+.DS_Store
+._*
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Edytory / IDE
+.vscode/
+.idea/
