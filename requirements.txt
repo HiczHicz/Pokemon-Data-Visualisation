@@ -1,0 +1,15 @@
+beautifulsoup4
+ipython
+kaleido>=1.0.0
+matplotlib
+numpy
+pandas
+Pillow
+plotly
+requests
+schedule
+seaborn
+selenium
+tqdm
+wordcloud
+yfinance
