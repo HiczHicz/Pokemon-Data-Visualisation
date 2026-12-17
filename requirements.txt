@@ -1,4 +1,5 @@
 beautifulsoup4
+jupyter
 ipython
 kaleido>=1.0.0
 matplotlib
