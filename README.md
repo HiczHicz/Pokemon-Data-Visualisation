@@ -92,7 +92,7 @@ Analyzed across the **1,025 Pokémon** in the National Dex (9 generations, exclu
 *Theme: Quantifying the Differences Between Formats.* Animated waffle chart stepping through generations, comparing playable card pools across **Standard Legal**, **Expanded Legal**, and **Unlimited Legal**.
 * **Key takeaways:** Shows how format rotation keeps competitive play fresh — older sets (such as First Generation) remain playable in **Unlimited** while shrinking in Expanded and Standard.
 
-![Legalities by Generations](visualizations\tcg_legality_by_generations.gif)
+![Legalities by Generations](https://github.com/HiczHicz/Pokemon-Data-Visualisation/blob/main/visualizations/tcg_legality_by_generations.gif?raw=true)
 
 #### 9. Analytics of Banned Cards
 *Theme: Principles of Card Banning.* Dual-panel breakdown of banned cards (**Expanded: 39**, **Unlimited: 6**) by generation and card supertype.
