@@ -6,6 +6,7 @@ numpy
 pandas
 Pillow
 plotly
+pre-commit
 requests
 schedule
 seaborn
